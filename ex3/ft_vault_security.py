@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-def main():
+def main() -> None:
     print("=== CYBER ARCHIVES - VAULT SECURITY SYSTEM ===")
     print("\nInitiating secure vault access...")
     print("Vault connection established with failsafe protocols")
@@ -19,6 +19,7 @@ def main():
 
     print("Vault automatically sealed upon completion\n")
     print("All vault operations completed with maximum security.")
+
 
 if __name__ == "__main__":
     main()
